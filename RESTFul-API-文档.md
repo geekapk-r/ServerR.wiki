@@ -331,6 +331,10 @@ dev_bio: string / null
 
 + `max=num` 限制条数
 
+`GET /timeline/<uids>` 获取以 `','` 切分 uid 列表的时间线 JSON 对象列表
+
++ `max=num` 限制条数
+
 ### __通知__ API
 
 `POST /notification/<uid>/<cid>` 新建一个 `@`
