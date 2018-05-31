@@ -32,6 +32,7 @@ GeekApk 提供了两种环境变量，Diesel 和 Rocket 又各占两种
 
 + `ROCKET_ENV` 一般为 `test` 或 `prod`
 + `DATABASE_URL` 你的数据库连接配置
++ `VERBOSE` 如果有这个变量，开启调试模式
 
 ## Rocket 配置
 
@@ -50,6 +51,8 @@ Restart=always
 RestartSec=0
 Environment=ROCKET_ENV=production
 ```
+
+`journalctl` 会记录程序的日志输出
 
 也可以选择每天重启：
 
