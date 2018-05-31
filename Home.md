@@ -14,7 +14,7 @@ GeekApk ServerR 是一个泛向面向 __Android__ 社区的服务器，提供 __
 
 GeekApk 使用这些库没有经过他们作者任何形式的许可 :smile_cat:，在这里表示感谢，这些库真棒
 
-这里包含了 GeekApk 服务器 API 文档和内部文档，当然也有部署帮助 :rocket:
+这里包含了 GeekApk 服务器 API 文档和内部文档，当然也有 [部署帮助 :rocket:](https://github.com/geekapk-r/ServerR/wiki/ServerR-%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97)
 
 如果想要了解 Rust Crate 的文档请访问 [GitHub Pages](geekapk-r.github.io/ServerR)
 
