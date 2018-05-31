@@ -297,6 +297,8 @@ dev_bio: string / null
 
 `GET /comment/all` 获取创建时间排行的全站 _CID_ JSON 列表
 
++ `max=num` 条数限制
+
 `GET /comment/<cid>` 获取评论 JSON 对象
 
 以新内容为 body `PUT /comment/<cid>` 更新评论内容
